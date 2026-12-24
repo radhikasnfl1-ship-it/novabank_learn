@@ -1,7 +1,6 @@
 select 
     branch_id,
     branch_name,
-    city,
     state,
     region,
     ifsc_code,
