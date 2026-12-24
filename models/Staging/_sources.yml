@@ -1,0 +1,29 @@
+version: 2
+
+sources:
+  - name: core_banking
+    description: "Banking files"
+    database: NB_RAW
+    schema: CORE
+
+    config:
+      loaded_at_field: _LOADED_AT
+      freshness:
+        warn_after:
+          count: 24
+          period: hour
+        error_after:
+          count: 48
+          period: hour
+
+    tables:
+      - name: branches_raw
+      - name: CUSTOMERS_RAW
+
+  - name: crm
+    description: "CRM data"
+    database: NB_RAW
+    schema: CRM
+
+    tables:
+      - name: COMPLAINT_RAW

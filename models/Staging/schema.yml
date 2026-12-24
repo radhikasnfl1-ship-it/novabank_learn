@@ -1,0 +1,13 @@
+
+sources:
+  - name: raw_core
+    database: NB_OPS
+    schema: SCRATCH
+
+    tables:
+      - name: BRANCHES_RAW
+        columns:
+          - name: BRANCH_ID
+            data_tests:
+              - unique
+              - not_null
